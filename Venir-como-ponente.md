@@ -12,3 +12,6 @@ Ya que los **GPUL Labs** nacen con la finalidad principal de apoyar y difundir e
 Para más información sobre las licencias, mira [nuestras sugerencias](Licencias-sugeridas).
 
 Ya que en la vida real los problemas hay que resolverlos de forma práctica, sería genial que todas las actividades sean eminentemente prácticas pero por supuesto la teoría también es importante y nuestros ponentes tienen libertad total, con un **duración máxima de 2 horas** por actividad.
+
+#### Pull request
+Por último pedirte que nos hagas un pull request en este repositorio para meter tus slides y el material que tengas de la actividad en la carpeta [`documentacion-charlas`](https://github.com/gpul-labs/labs2017/tree/master/documentacion-charlas/) de este repositorio para que cualquiera pueda acceder a todo por si no ha venido o quiere repasar cosillas ;)
