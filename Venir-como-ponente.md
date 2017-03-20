@@ -6,7 +6,7 @@ Te grabaremos en video para que quienes no puedan acercarse a las charlas puedan
 
 Ya que los **GPUL Labs** nacen con la finalidad principal de apoyar y difundir el software libre, nos gustaría predicar un poco con el ejemplo y pedirte un par de cosillas:
 - La actividad debe tratar sobre una tecnología *[Software libre](https://es.wikipedia.org/wiki/Software_libre)*.
-- También nos gustaría que usases un *sistema operativo libre*.
+- También nos gustaría que siempre que puedas, usases un *sistema operativo libre*, aunque somos flexibles.
 - La documentación y slides que tengas para la charla deben ser publicadas con una *[licencia libre](http://www.gnu.org/licenses/license-list.es.html#DocumentationLicenses)*, nosotros te sugerimos la [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) pero queda a tu libre elección ;)
 
 Para más información sobre las licencias, mira [nuestras sugerencias](Licencias-sugeridas).
